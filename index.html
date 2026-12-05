@@ -1,0 +1,12 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive"><meta name="referrer" content="no-referrer">
+<title>Sign in</title>
+<link rel="stylesheet" href="static/css/app.css">
+<style>.gate{max-width:380px;margin:14vh auto;background:var(--surface);border:1px solid var(--rule);border-radius:6px;padding:26px 28px}.gate h1{font-size:1.3rem}.gate p{color:var(--ink-2);font-size:.9rem}
+form[action="/feedback"],form[action="/logout"],form[action="/admin/update"],.who,a[href="/p/admin"]{display:none!important}</style>
+<script src="static/js/theme.js"></script></head>
+<body><div id="gate" class="gate"><h1>Вход / Sign in</h1><p>Закрытый ресурс. Введите пароль.<br>Private resource. Enter the password.</p>
+<form id="gf" class="form"><label>Пароль / Password<input id="pw" type="password" autocomplete="current-password" required autofocus></label>
+<button class="btn btn-primary">Войти / Sign in</button><p id="gerr" class="error" role="alert" hidden>Неверный пароль / Wrong password</p><p id="gload" hidden>Загрузка… / Loading…</p></form></div>
+<script src="static/vendor/d3.min.js"></script><script src="static/js/static_site.js"></script></body></html>
